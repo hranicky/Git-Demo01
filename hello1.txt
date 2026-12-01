@@ -3,3 +3,6 @@
 0003	3rd line added in feature-1;
 0004	4th line added at local repo
 0005  5th line added at remote (github);
+0006	6th line added at local remote (github);
+
+
