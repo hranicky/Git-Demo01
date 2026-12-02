@@ -1,4 +1,4 @@
-0001	"Hello GIT! this is First Line"  
+0001	"Hello GIT! this is First Line"  NEW xyz
 0002	This is a Modification of hello1.txt
 0003	3rd line added in feature-1;
 0004	4th line added at local repo
